@@ -1,0 +1,145 @@
+{
+  "@@locale": "en",
+  "commonRetry": "Retry",
+  "commonCancel": "Cancel",
+  "commonConfirm": "Confirm",
+  "commonOk": "OK",
+  "commonLoading": "Loading…",
+  "commonShowPassword": "Show password",
+  "commonHidePassword": "Hide password",
+  "commonSave": "Save",
+  "commonEdit": "Edit",
+  "commonDelete": "Delete",
+  "errorTitle": "Something went wrong",
+  "errorGeneric": "An unexpected error occurred. Please try again.",
+  "errorNetwork": "No internet connection. Check your network and try again.",
+  "errorServer": "The server is having trouble. Please try again later.",
+  "errorUnauthorized": "Your session has expired. Please sign in again.",
+  "errorCache": "Could not read local data.",
+  "errorNotFound": "This item no longer exists.",
+  "emptyTitle": "Nothing here yet",
+  "emptyMessage": "There is no data to display.",
+  "offlineBanner": "You are offline. Showing saved data.",
+  "validationRequired": "This field is required.",
+  "validationEmail": "Enter a valid email address.",
+  "validationMinLength": "Must be at least {min} characters.",
+  "@validationMinLength": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "validationPasswordMismatch": "Passwords do not match.",
+  "validationPositiveNumber": "Enter a number greater than 0.",
+  "validationNonNegativeInt": "Enter a whole number (0 or more).",
+  "authLoginTitle": "Sign in",
+  "authLoginSubtitle": "Welcome back! Sign in to continue.",
+  "authUsername": "Username",
+  "authPassword": "Password",
+  "authLoginButton": "Sign in",
+  "authInvalidCredentials": "Incorrect username or password.",
+  "authDemoAccount": "Demo account: {username} / {password}",
+  "@authDemoAccount": {
+    "placeholders": {
+      "username": {
+        "type": "String"
+      },
+      "password": {
+        "type": "String"
+      }
+    }
+  },
+  "authNoAccount": "Don't have an account?",
+  "authRegisterTitle": "Create account",
+  "authFirstName": "First name",
+  "authLastName": "Last name",
+  "authEmail": "Email",
+  "authConfirmPassword": "Confirm password",
+  "authRegisterButton": "Create account",
+  "authRegisterSuccess": "Account created. Please sign in.",
+  "authLogout": "Sign out",
+  "authLogoutConfirmTitle": "Sign out?",
+  "authLogoutConfirmMessage": "Data saved on this device will be removed.",
+  "productsTitle": "Products",
+  "productsAdd": "Add product",
+  "productsEmptyTitle": "No products yet",
+  "productsEmptyMessage": "Pull down to refresh, or add a new product.",
+  "productStock": "In stock: {count}",
+  "@productStock": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "productName": "Name",
+  "productDescription": "Description",
+  "productCategory": "Category",
+  "productPrice": "Price",
+  "productStockField": "Stock",
+  "productRating": "Rating",
+  "productCreateTitle": "New product",
+  "productEditTitle": "Edit product",
+  "productSaved": "Product saved.",
+  "productDeleteConfirmTitle": "Delete product?",
+  "productDeleteConfirmMessage": "\"{title}\" will be deleted. This cannot be undone.",
+  "@productDeleteConfirmMessage": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "productDeleted": "Product deleted.",
+  "settingsTitle": "Settings",
+  "settingsAccount": "Account",
+  "settingsTheme": "Theme",
+  "settingsThemeSystem": "System",
+  "settingsThemeLight": "Light",
+  "settingsThemeDark": "Dark",
+  "settingsLanguage": "Language",
+  "settingsLanguageSystem": "System default",
+  "settingsEnvironment": "Environment: {flavor}",
+  "@settingsEnvironment": {
+    "placeholders": {
+      "flavor": {
+        "type": "String"
+      }
+    }
+  },
+  "errorCancelled": "Cancelled.",
+  "authContinueWithGoogle": "Continue with Google",
+  "authContinueWithApple": "Continue with Apple",
+  "updateTitle": "Update required",
+  "updateMessage": "Version {current} is no longer supported. Please update to version {minimum} or later.",
+  "@updateMessage": {
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "minimum": {
+        "type": "String"
+      }
+    }
+  },
+  "updateButton": "Update now",
+  "notificationsSection": "Notifications",
+  "notificationsPermissionTitle": "Turn on notifications?",
+  "notificationsPermissionMessage": "We'll let you know about product updates and offers. You can change this anytime in Settings.",
+  "notificationsPermissionAllow": "Allow",
+  "notificationsPermissionLater": "Not now",
+  "notificationsStatusAuthorized": "Notifications are on",
+  "notificationsStatusProvisional": "Delivered quietly",
+  "notificationsStatusDenied": "Notifications are off",
+  "notificationsStatusNotDetermined": "Not set up yet",
+  "notificationsEnable": "Turn on",
+  "notificationsOpenSettings": "Open settings",
+  "notificationsTopicProductUpdates": "Product updates",
+  "notificationsTopicPromotions": "Promotions & offers",
+  "notificationsTopicsUnavailable": "Topics require push notifications (Firebase) to be configured.",
+  "notificationsTestReminder": "Send a test reminder in 10 seconds",
+  "notificationsTestReminderScheduled": "Reminder scheduled.",
+  "notificationsTestTitle": "Test reminder",
+  "notificationsTestBody": "Local notifications are working."
+}

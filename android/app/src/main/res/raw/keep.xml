@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Release bật shrinkResources: giữ icon dùng cho notification (tham chiếu
+     bằng tên chuỗi từ Dart nên R8 không thấy). -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@mipmap/ic_launcher,@drawable/*" />
