@@ -68,3 +68,7 @@ android/key.properties
 
 # gen-l10n output (tu sinh khi pub get / build vi flutter.generate: true)
 lib/l10n/gen/
+
+# Claude Code: cấu hình cá nhân (không chia sẻ cho team)
+CLAUDE.local.md
+.claude/settings.local.json
