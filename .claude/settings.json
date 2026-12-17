@@ -40,6 +40,16 @@
             "timeout": 30
           }
         ]
+      },
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "dart \"$CLAUDE_PROJECT_DIR/tool/claude/guard_shell.dart\"",
+            "timeout": 30
+          }
+        ]
       }
     ],
     "PostToolUse": [

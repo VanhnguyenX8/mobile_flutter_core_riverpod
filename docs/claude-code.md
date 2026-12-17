@@ -40,6 +40,9 @@ Chọn bằng `/output-style`.
 - `tool/claude/protect_files.dart` (PreToolUse): chặn Edit/Write vào `*.g.dart`,
   `*.freezed.dart`, `lib/l10n/gen/`, `drift_schemas/`, `.env.*` (trừ `.env.example`), keystore.
 - `tool/claude/format_dart.dart` (PostToolUse): `dart format` file `.dart` vừa sửa.
+- `tool/claude/guard_shell.dart` (PreToolUse, Bash/PowerShell): chặn lệnh đọc `.env.*`/keystore,
+  `rm -rf`, `Remove-Item -Recurse`, `git push --force`, `git reset --hard`, `git clean -f`,
+  `--no-verify`. Bổ sung cho `permissions.deny` (deny không chặn `cat .env.prod` qua shell).
 
 Hook viết bằng Dart nên chạy được trên cả Windows và macOS. Cần `dart` có trong `PATH`.
 

@@ -1,6 +1,7 @@
 ---
 name: finish-task
 description: Quy trình chốt một thay đổi trước khi commit — kiểm tra (verify), review kiến trúc bằng subagent, cập nhật docs/ADR, rồi đề xuất commit message. Dùng khi user nói "xong rồi", "chốt", "chuẩn bị commit", "review lại giúp".
+<!-- tác dụng dùng để vô hiệu hóa gọi đối với text thường, chỉ được gọi khi tự gõ như /finshtask-->
 disable-model-invocation: true
 ---
 
